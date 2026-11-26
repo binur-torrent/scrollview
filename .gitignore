@@ -1,0 +1,7 @@
+.env
+mobile/.env
+node_modules/
+mobile/node_modules/
+uploads/
+dist/
+mobile/.expo/

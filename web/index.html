@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slidepilot — Present freely</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar"><a class="brand" href="/" aria-label="Slidepilot home"><span class="brand-mark">◢</span> slidepilot<span class="brand-dot">.</span></a><span class="top-note"><span class="live-dot"></span> YOUR PRESENTATION, YOUR PACE</span></header>
+    <main>
+      <section class="setup" id="setup">
+        <div class="intro"><div class="eyebrow">THE ROOM IS YOURS <span>✦</span></div><h1>Present freely.<br /><em>Stay in the moment.</em></h1><p>Put your slides on the big screen. Use your phone to move through them, whenever you're ready.</p></div>
+        <div class="upload-card"><div class="step-label">01 <span>YOUR DECK</span></div><label class="dropzone" id="dropzone" for="file"><span class="upload-icon">↥</span><strong>Drop your presentation here</strong><span>or <u>browse files</u> to get started</span><small>PDF, PPTX or PPT · up to 100 MB</small></label><input type="file" id="file" accept=".pdf,.pptx,.ppt,application/pdf" hidden /><div class="upload-status" id="upload-status" role="status"></div></div>
+        <div class="steps"><div><span class="step-number">01</span><span>Upload your slides</span></div><div><span class="step-number">02</span><span>Scan with your phone</span></div><div><span class="step-number">03</span><span>Take the stage</span></div></div>
+      </section>
+      <section class="presentation hidden" id="presentation">
+        <div class="present-top"><div><div class="eyebrow">PRESENTATION READY <span>✦</span></div><h2 id="deck-name">Your presentation</h2></div><button class="text-button" id="new-deck">＋ New presentation</button></div>
+        <div class="workspace"><div class="viewer"><div class="viewer-bar"><span><span class="live-dot"></span> LIVE PRESENTATION</span><span id="slide-counter">Slide 1 of 1</span></div><div class="slide-stage" id="slide-stage"><canvas id="slide-backdrop" aria-hidden="true"></canvas><canvas id="slide-canvas"></canvas><div id="remote-pointer" aria-hidden="true"></div><div class="loading-slide" id="loading-slide">Preparing your slides…</div></div><div class="viewer-controls"><button id="prev" aria-label="Previous slide">←</button><span id="control-count">01 / 01</span><button id="next" aria-label="Next slide">→</button><button id="fullscreen" class="fullscreen-button">⛶ <span>Full screen</span></button></div><div id="desktop-status" class="desktop-status" role="status"></div></div><aside class="pair-card"><div class="step-label">02 <span>CONNECT YOUR PHONE</span></div><h3>You're in control.</h3><p>Open Slidepilot on your phone and scan this code. Both devices need to be on the same Wi‑Fi.</p><div class="qr-frame"><img id="qr" alt="QR code to pair phone" /></div><div class="code-label">PAIRING CODE</div><div class="pair-code" id="pair-code"></div><div class="connected" id="connected"><span class="status-light"></span><span id="connected-text">Waiting for your phone</span></div><div class="pair-help">Or open the link on your phone:<br/><a id="pair-link" target="_blank" rel="noopener"></a></div></aside></div>
+        <p class="keyboard-tip">TIP: Your keyboard’s ← and → keys work too.</p>
+      </section>
+    </main>
+    <footer><span>slidepilot<span class="brand-dot">.</span></span><span>Make every moment count.</span></footer>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

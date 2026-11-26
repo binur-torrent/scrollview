@@ -1,0 +1,8 @@
+node_modules
+mobile
+desktop
+docs
+uploads
+dist
+.env
+.git

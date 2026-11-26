@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Slidepilot",
+    "slug": "slidepilot",
+    "scheme": "slidepilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.slidepilot.app", "infoPlist": { "NSCameraUsageDescription": "Scan a presentation QR code to pair your clicker.", "NSLocalNetworkUsageDescription": "Connect to a presentation on your Wi-Fi network.", "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true } } },
+    "android": { "package": "com.slidepilot.app", "permissions": ["CAMERA", "INTERNET"] },
+    "plugins": [["expo-camera", { "cameraPermission": "Scan a presentation QR code to pair your clicker." }]]
+  }
+}
